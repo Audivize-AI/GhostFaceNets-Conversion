@@ -5,10 +5,10 @@ import json
 from tkinter.ttk import Separator
 import numpy as np
 import tensorflow as tf
+from keras.utils import losses_utils
 from tensorflow import keras
 from tensorflow.keras.callbacks import ModelCheckpoint, ReduceLROnPlateau, LearningRateScheduler
 from tensorflow.python.keras import backend as K
-from tensorflow.python.keras.utils import losses_utils
 
 
 class Gently_stop_callback(keras.callbacks.Callback):
